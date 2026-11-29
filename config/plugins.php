@@ -157,7 +157,7 @@
 			'name' => "Limiter",
 			'group' => "dynamics",
 			'video' => "laExcuCMDY4",
-			'description' => "This plugin implements a limiter with flexible configuration. In most cases\nit acts as a brick-wall limiter but there are several settings for which is\nacts as an compressor with extreme settings, so the output signal may exceed\nthe limiter's threshold. It prevents input signal from raising over the\nspecified Threshold."
+			'description' => "This plugin implements a limiter with flexible configuration. In most cases\nit acts as a brick-wall limiter but there are several settings for which is\nacts as a compressor with extreme settings, so the output signal may exceed\nthe limiter's threshold. It prevents input signal from raising over the\nspecified Threshold."
 		),
 		array(
 			'id' => "loud_comp",
