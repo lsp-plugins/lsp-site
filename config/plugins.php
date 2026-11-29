@@ -234,7 +234,7 @@
 			'name' => "Multisampler",
 			'group' => "samplers",
 			'video' => "GsNfZ0TF-bk",
-			'description' => "This plugin implements multi-instrument MIDI sample player with stereo input\nand stereo output. For each instrument there are up to eight samples available\nto play for different note velocities. Also each instrument has it's own stereo\noutput that makes possible to record instrument outputs into individual tracks."
+			'description' => "This plugin implements multi-instrument MIDI sample player with stereo input\nand stereo output. For each instrument there are up to eight samples available\nto play for different note velocities. Also each instrument has its own stereo\noutput that makes possible to record instrument outputs into individual tracks."
 		),
 		array(
 			'id' => "noise_generator",
@@ -311,7 +311,7 @@
 			'name' => "Room Builder",
 			'group' => "convolution",
 			'video' => "J-ruYw9TwCE",
-			'description' => "This plugin allows one to simulate impulse response of any modelled room or space.\nThe basic principle is based on generating of unit audio impulse and then\ncapturing all it's reflections from environment by special capturing objects\nthat simulate microphone capsules. So, in fact, this algorithm is a kind of\nraytracing algorithm but instead of single rays it performs tracing of ray\ngroups. This allows one to simulate large spaces without significant loosing\nof quality and precision."
+			'description' => "This plugin allows one to simulate impulse response of any modelled room or space.\nThe basic principle is based on generating of unit audio impulse and then\ncapturing all its reflections from environment by special capturing objects\nthat simulate microphone capsules. So, in fact, this algorithm is a kind of\nraytracing algorithm but instead of single rays it performs tracing of ray\ngroups. This allows one to simulate large spaces without significant loosing\nof quality and precision."
 		),
 		array(
 			'id' => "sampler",
