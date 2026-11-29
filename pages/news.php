@@ -56,7 +56,7 @@
   <li>Parametric Equalizer.</li>
   </ul>
 <li>Changed numbering of dynamic points in the UI to start with 1 in Dynamics Processor and Multiband Dynamics Processor plugin series.</li>
-<li>Added ability to reset parameter to it's default value in combo boxes by double-clicking with the right mouse button.</li>
+<li>Added ability to reset parameter to its default value in combo boxes by double-clicking with the right mouse button.</li>
 <li>Polling interval of shared memory catalog state became dynamic and varies from 10 milliseconds when there is some load on catalog up to 320 milliseconds, when there is no additional load.</li>
 <li>Added delay (default 200 ms) before changing file status to 'Loading' in File widget to avoid flickering when quickly navigating over file list.</li> 
 <li>Several non-critical fixes and improvements in low-level DSP library of plugin.</li>
@@ -103,7 +103,7 @@
   <li>Multiband Limiter;</li>
   <li>Multiband Ring-Modulated Sidechain.</li>
 </ul>
-<li>Usage of system FreeType library for hosts that provide it's own built-in FreeType library now is turned off by default and can be turned on by setting the LSP_WS_FORCE_SYSTEM_FREETYPE=on environment variable.</li>
+<li>Usage of system FreeType library for hosts that provide its own built-in FreeType library now is turned off by default and can be turned on by setting the LSP_WS_FORCE_SYSTEM_FREETYPE=on environment variable.</li>
 <li>Fixed regression in filter transfer function calculation functions that could yield to improper display of filter characteristics for the highest frequency band on some crossovers.</li>
 <li>Fixed VST3 scaling issues on MacOS (contributed by lltwist @ github.com)</li>
 <li>Fixed regression that caused a crash when launching standalone plugins in headless mode.</li>
@@ -1140,7 +1140,7 @@ and UI technical debts. All these changes make LSP Project much better in the UI
 benefits on processors which have fast AVX implementation (All Intel Core 6 generation processors and above, AMD Zen generation processors and above).
 There was improved support of AArch64 architecture, and some part of DSP code already has been ported to this architecture. The DSP code for ARMv7
 architecture also has been additionally refactored and optimized.</p>
-<p>Also, the project became more portable because introduced it's own support of XML document parsing mechanism and does not require the expat library more.</p>
+<p>Also, the project became more portable because introduced its own support of XML document parsing mechanism and does not require the expat library more.</p>
 <p>The overall list of changes is the following:</p>
 <ul>
 <li>Source code now compiles for the ARMv6A architecture.</li>
@@ -1195,7 +1195,7 @@ room (and not only room). You just need to model it first in a 3D editor/designe
 <li><b>Implemented 3D reverb simulator plugin series - Room Builder Mono and Room Builder Stereo</b>.</li>
 <li>Fixed improper InlineDisplay feature support in LV2 TTL files.</li>
 <li>Plugin names now have 'LSP' prefix for the LV2 format.</li>
-<li>Each plugin can now provide it's custom UI class which is derived from common plugin's UI class.</li>
+<li>Each plugin can now provide its custom UI class which is derived from common plugin's UI class.</li>
 <li>Code now compiles for the PPC64 architecture.</li>
 <li>Code now compiles for the IBM s390x architecture.</li>
 <li>Added command-line option to pass configuration file name for standalone JACK plugins.</li>
@@ -1625,7 +1625,7 @@ convolution algorithms. Also, as usual, new plugins are implemented. Detailed ch
 <li>Added possibility to minimize visual space used by plugin by reducing size of rack mount studs in the UI.</li>
 <li>Plugin UIs now store global configuration in ~/.config/lsp-plugins/lsp-plugins.cfg file.</li>
 <li>Fixed MIDI output for JACK wrapper.</li>
-<li>Added avoiding of denormal floating point values that may cause extra CPU performance penalty by modifying MXCSR register value before audio processing stage and restoring it's value after audio processing stage.</li>
+<li>Added avoiding of denormal floating point values that may cause extra CPU performance penalty by modifying MXCSR register value before audio processing stage and restoring its value after audio processing stage.</li>
 </ul>
 
 <h3>2016-08-09</h3>
@@ -1764,7 +1764,7 @@ convolution algorithms. Also, as usual, new plugins are implemented. Detailed ch
 <p>You may get the release files from the <a href="/?page=download">download page</a>.</p>
 
 <h3>2015-12-14</h3>
-<p>The project becomes it's own domain name and site.<p>
+<p>The project becomes its own domain name and site.<p>
 
 <h3>2015-10-09</h3>
 <p>The project has been started. The first commit with initial import was made to the code repository.<p>
