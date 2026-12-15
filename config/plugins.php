@@ -339,7 +339,7 @@
 			'name' => "Spectrum Analyzer",
 			'group' => "analyzers",
 			'video' => "N4OjF2sJUHg",
-			'description' => "This plugin performs spectral analysis of up to 16 channels. Stereo channels\nalso are possible to analyze by utilizing special modes and selecting\ncorresponding channels. It does not affect any changes to the input signal,\nso can be placed anywhere where the metering is needed."
+			'description' => "This plugin performs spectral analysis of up to 16 channels. Stereo channels\nalso are possible to analyze by utilizing special modes and selecting\ncorresponding channels. It does not affect any changes to the input signal,\nso it can be placed anywhere the metering is needed."
 		),
 		array(
 			'id' => "surge_filter",
