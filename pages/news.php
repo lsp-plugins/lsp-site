@@ -1,5 +1,54 @@
 <h1>NEWS</h1>
 
+<h3>2026-12-21</h3>
+
+<p>The traditional release of LSP Plugins 1.2.38!</p>
+<ul>
+<li><b>Implemented Stereo Scissors plugin for controlling stereo image of audio track.</b></li>
+<li>LSP Plugins are now capable with offline audio processing mode: all offline jobs
+  like file loading execute immediately in offline processing mode while previously
+  they were queued and executed in a separate thread with some delay.</li>
+<li>Extended the maximum amplification gain of faders up to +36 dB in Mixer plugin series.</li>
+<li>Added ability to control the gain and balance faders using mouse scroll by holding
+  mouse pointer at any position inside of fader's area in the Mixer plugin series.</li>
+<li>Added button that allows to dim mixer channels in the Mixer plugin series - the button
+  reduces the gain of every channel by 24 dB.</li>
+<li>Removed bypass button from the UI of plugins that do not have it.</li>
+<li>DSP optimizations is now configurable via environment variables which can be set to logical
+  '0', '1', 'off', 'on', 'no', 'yes', 'false', 'true' values. The list of variables:</li>
+  <ul>
+    <li>LSP_DSP_NO_SSE disables optimizations for SSE instruction set and later SSE family instruction sets.</li>
+    <li>LSP_DSP_NO_SSE2 disables optimizations for SSE2 instruction set and later SSE family instruction sets.</li>
+    <li>LSP_DSP_NO_SSE3 disables optimizations for SSE3/SSSE3 instruction set and later SSE family instruction sets.</li>
+    <li>LSP_DSP_NO_SSE4 disables optimizations for SSE4 instruction set and later SSE family instruction sets.</li>
+    <li>LSP_DSP_NO_AVX disables optimizations for AVX and AVX2 instruction sets.</li>
+    <li>LSP_DSP_NO_AVX2 disables optimizations for AVX2 instruction set.</li>
+    <li>LSP_DSP_NO_AVX512 disables optimizations for AVX512 and later instruction sets like AVX 10.</li>
+    <li>LSP_DSP_NO_ASIMD disables ASIMD optimizations for AArch64-based CPUs.</li>
+    <li>LSP_DSP_NO_NEON disables NEON optimizations for ARM32-based CPUs.</li>
+    <li>LSP_DSP_STD_MEMCPY utilizes standard memcpy functions instead own implementations for different instruction sets.</li>
+  </ul>
+<li>Small optimization of dynamic processing units to avoid extra memory copies.</li>
+<li>Small optimizations of the Clipper and Multiband Clipper plugin series.</li>
+<li>Several optimizations of Multiband plugin series to avoid extra memory copies:</li>
+  <ul>
+    <li>Multiband Compressor;</li>
+    <li>Multiband Dynamics Processor;</li>
+    <li>Multiband Gate;</li>
+    <li>Multiband Expander.</li>
+  </ul>
+<li>Optimizations of CPU consumption by Autogain plugin series.</li>
+<li>Many optimizations of DSP code related to mixing, oversampling and memory copying.</li>
+<li>Significant improvement of RMS and SMA calculation algorithms for Sidechain and Loudness Meter modules.</li>
+<li>Fixed invalid VST3 legacy plugin identifier generation in moduleinfo.json.</li>
+<li>Fixed crash of VST3 plugins on setState when no setupProcessing was called.</li>
+<li>Fixed VST3 window sizing on MacOS (contributed by lltwist @ github).</li>
+<li>Fixed bugs in implementations of dsp::sign_minmax function (contributed by David Geldreich).</li>
+<li>Some improvements related to focusing input on X11 (Contributed by Jason A. Donenfeld);</li>
+<li>Fixed broken synchronization of internal KVT storage for VST3 format which could
+  result in not saving instrument/channel text names in the plugin's UI.</li>
+</ul>
+
 <h3>2026-11-01</h3>
 
 <p>LSP Plugins 1.2.37 released!</p>

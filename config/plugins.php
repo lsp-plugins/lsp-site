@@ -3,7 +3,7 @@
 	$PACKAGE = array(
 		'artifact' => "lsp-plugins",
 		'name' => "Linux Studio Plugins",
-		'version' => "1.2.37",
+		'version' => "1.2.38",
 		'brand' => "LSP",
 		'short' => "LSP",
 		'full' => "Linux Studio Plugins",
@@ -340,6 +340,13 @@
 			'group' => "analyzers",
 			'video' => "N4OjF2sJUHg",
 			'description' => "This plugin performs spectral analysis of up to 16 channels. Stereo channels\nalso are possible to analyze by utilizing special modes and selecting\ncorresponding channels. It does not affect any changes to the input signal,\nso it can be placed anywhere the metering is needed."
+		),
+		array(
+			'id' => "stereo_scissors",
+			'name' => "Stereo Scissors",
+			'group' => "utilities",
+			'video' => "AoANGpJqGIY",
+			'description' => "A plugin that allows to manipulate stereo signal parameters like Mid/Side balance, Panning and Balance, stereo field rotation and more."
 		),
 		array(
 			'id' => "surge_filter",
@@ -4196,6 +4203,26 @@
 			'gst_uid' => "lsp-plugins-spectrum-analyzer-x8",
 			'standalone' => true,
 			'groups' => array("Analyser")
+		),
+		array(
+			'id' => "stereo_scissors",
+			'name' => "Stereo Scissors",
+			'author' => "Vladimir Sadovnikov",
+			'version' => "1.0.0",
+			'bundle' => "stereo_scissors",
+			'description' => "Stereo Scissors",
+			'acronym' => "SS1",
+			'ladspa_uid' => '5002364',
+			'ladspa_label' => "http://lsp-plug.in/plugins/ladspa/stereo_scissors",
+			'lv2_uri' => "http://lsp-plug.in/plugins/lv2/stereo_scissors",
+			'lv2ui_uri' => "http://lsp-plug.in/ui/lv2/stereo_scissors",
+			'vst2_uid' => "ss1s",
+			'vst3_uid' => "64737020737331202020202073733173",
+			'vst3ui_uid' => "75692020737331202020202073733173",
+			'clap_uid' => "in.lsp-plug.stereo_scissors",
+			'gst_uid' => "lsp-plugins-stereo-scissors",
+			'standalone' => true,
+			'groups' => array("Utility")
 		),
 		array(
 			'id' => "surge_filter_mono",
